@@ -7,8 +7,15 @@ composer require servality/xero
 ### Basic Usage
 ```php
 $config = [
-
-]
+       'authentication' => [
+           'consumer_key' => 'appication_consumer_key',
+           'consumer_secret' => 'appication_consumer_secret',
+           'private_key_file' => 'path/to/private_key.pem',
+           'private_key_passphrase' => 'passphrase'
+       ],
+       'response' => 'json', //json or xml
+       'user_agent' => 'application_name'
+   ]
 
 $xero = new XeroApplication($config);
 
@@ -16,9 +23,9 @@ $xero->invoices()->get(); //return all invoices
 ```
 
 ### Query Options
-Query options can be chained and must be followed by a get method.
+Query options can be chained and must be followed by a get method to complete the request.
 ```php
-$xero = new XeroApplication([...]);
+$xero = new XeroApplication($config);
 
 $xero->contacts()-where()->page()->get();
 ```
