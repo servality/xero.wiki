@@ -1,6 +1,6 @@
 ## Accounts
 #### Setup
-see complete configuration options on the [home] (https://github.com/servality/xero/wiki)page
+see complete configuration options on the [home](https://github.com/servality/xero/wiki) page
 ```php
 $config = [...];
 
