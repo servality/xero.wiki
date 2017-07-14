@@ -1,5 +1,3 @@
-## Contacts
-
 See [Contacts](https://developer.xero.com/documentation/api/contacts) at Xero Developer for more information.
 
 #### Get All Contacts
@@ -19,7 +17,8 @@ $xml = '
       <Contact>
         ...
       </Contact>
-    </Contacts>';
+    </Contacts>
+';
 
 $xero->contacts()->create($xml)
 ```
@@ -31,7 +30,8 @@ $xml = '
       <Contact>
         ...
       </Contact>
-    </Contacts>';
+    </Contacts>
+';
 
 $xero->contacts()->update($contactId, $xml);
 ```

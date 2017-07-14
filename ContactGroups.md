@@ -1,5 +1,3 @@
-## Contact Groups
-
 See [Contact Groups](https://developer.xero.com/documentation/api/contactgroups) at Xero Developer for more information.
 
 #### Setup

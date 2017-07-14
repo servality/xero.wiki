@@ -1,5 +1,3 @@
-## Bank Transactions
-
 See [Bank Transactions](https://developer.xero.com/documentation/api/banktransactions) at Xero Developer for more information.
 
 #### Setup

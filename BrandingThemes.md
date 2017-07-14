@@ -1,5 +1,3 @@
-## Branding Themes
-
 See [Branding Themes](https://developer.xero.com/documentation/api/branding-themes) at Xero Developer for more information.
 
 #### Setup

@@ -1,5 +1,3 @@
-## Accounts
-
 See [Accounts](https://developer.xero.com/documentation/api/accounts) at Xero Developer for more information.
 
 #### Setup

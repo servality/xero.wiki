@@ -1,5 +1,3 @@
-## Bank Transfers
-
 See [Bank Transfers](https://developer.xero.com/documentation/api/bank-transfers) at Xero Developer for more information.
 
 #### Setup

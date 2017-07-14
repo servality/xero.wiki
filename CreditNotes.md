@@ -1,5 +1,3 @@
-## Credit Notes
-
 See [Credit Notes](https://developer.xero.com/documentation/api/credit-notes) at Xero Developer for more information.
 
 #### Get All Credit Notes
