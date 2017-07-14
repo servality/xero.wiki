@@ -1,7 +1,21 @@
 ## Xero PHP Wrapper
-### Installation
+
+## Installation
+
+Recommended installation is through Composer.  
+
+console:
+
 ```bash
-composer require servality/xero
+composer require servality/xero:dev-master
+```
+or add to composer.json:
+```json
+    {
+      "require": {
+      "servality/xero": "dev-master"
+      }
+    }
 ```
 
 ### Basic Usage

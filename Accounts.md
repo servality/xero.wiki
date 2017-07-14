@@ -1,6 +1,9 @@
 ## Accounts
+
+See [Accounts](https://developer.xero.com/documentation/api/accounts) at Xero Developer for more information.
+
 #### Setup
-see complete configuration options on the [home](https://github.com/servality/xero/wiki) page
+see all configuration options on the [home](https://github.com/servality/xero/wiki) page
 ```php
 $config = [...];
 
@@ -17,24 +20,24 @@ $xero->accounts()->get('c993a9f3-29aa-487f-8914-fcff5b0bb9ac');
 #### Create
 ```php
 $xml = '
-<Accounts>
-    <Account>
-        ...
-    </Account>
-</Accounts>
-'
+    <Accounts>
+        <Account>
+            ...
+        </Account>
+    </Accounts>
+';
 
 $xero->accounts()->create($xml);
 ```
 #### Update
 ```php
 $xml = '
-<Accounts>
-    <Account>
-        ...
-    </Account>
-</Accounts>
-'
+    <Accounts>
+        <Account>
+            ...
+        </Account>
+    </Accounts>
+';
 
 $xero->accounts()->update('c993a9f3-29aa-487f-8914-fcff5b0bb9ac', $xml);
 ```
@@ -47,18 +50,18 @@ $xero->accounts()->delete('c993a9f3-29aa-487f-8914-fcff5b0bb9ac');
 $xero->accounts()->archive('c993a9f3-29aa-487f-8914-fcff5b0bb9ac');
 ```
 #### Request Parameters
-* [modifiedAfter](#modifiedAfter)
-* [where](#where)
-* [order](#order)
-##### modifiedAfter <a id="modifiedAfter"></a>
+* [ModifiedAfter](#modifiedAfter)
+* [Where](#where)
+* [Order](#order)
+##### ModifiedAfter <a id="modifiedAfter"></a>
 ```php
-$xero->accounts()->modifiedAfter('')->get();
+$xero->accounts()->modifiedAfter('2017-03-28T12:00:00')->get();
 ```
-##### where <a id="where"></a>
+##### Where <a id="where"></a>
 ```php
-$xero->accounts()->where('Name.contains("pty")')->get();
+$xero->accounts()->where('Name.contains("ANZ")')->get();
 ```
-##### order <a id="order"></a>
+##### Order <a id="order"></a>
 ```php
 //Ascending
 $xero->accounts()->order('Name')->get();

@@ -1,1 +1,1 @@
-##Manual Journals
+## Manual Journals
