@@ -15,7 +15,9 @@ $xero->bankTransfers()->get();
 ```
 #### Get Bank Transfer by ID
 ```php
-$xero->bankTransfers()->get('aa4d8d38-68d7-11e7-907b-a6006ad3dba0');
+$bankTransfers = 'aa4d8d38-68d7-11e7-907b-a6006ad3dba0';
+
+$xero->bankTransfers()->get($bankTransfers);
 ```
 #### Create
 ```php
@@ -27,7 +29,7 @@ $xml = '
     </BankTransfer\s>
 ';
 
-$xero->bankTransfers()->create('aa4d8d38-68d7-11e7-907b-a6006ad3dba0', $xml);
+$xero->bankTransfers()->create($xml);
 ```
 #### Request Parameters
 * [ModifiedAfter](#modifiedAfter)

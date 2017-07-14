@@ -15,7 +15,9 @@ $xero->accounts()->get();
 ```
 #### Get Account by ID
 ```php
-$xero->accounts()->get('c993a9f3-29aa-487f-8914-fcff5b0bb9ac');
+$accountId = 'c993a9f3-29aa-487f-8914-fcff5b0bb9ac';
+
+$xero->accounts()->get($accountId);
 ```
 #### Create
 ```php
@@ -31,6 +33,7 @@ $xero->accounts()->create($xml);
 ```
 #### Update
 ```php
+$accountId = 'c993a9f3-29aa-487f-8914-fcff5b0bb9ac';
 $xml = '
     <Accounts>
         <Account>
@@ -39,15 +42,19 @@ $xml = '
     </Accounts>
 ';
 
-$xero->accounts()->update('c993a9f3-29aa-487f-8914-fcff5b0bb9ac', $xml);
+$xero->accounts()->update($accountId, $xml);
 ```
 #### Delete
 ```php
-$xero->accounts()->delete('c993a9f3-29aa-487f-8914-fcff5b0bb9ac');
+$accountId = 'c993a9f3-29aa-487f-8914-fcff5b0bb9ac';
+
+$xero->accounts()->delete($accountId);
 ```
 #### Archive
 ```php
-$xero->accounts()->archive('c993a9f3-29aa-487f-8914-fcff5b0bb9ac');
+$accountId = 'c993a9f3-29aa-487f-8914-fcff5b0bb9ac';
+
+$xero->accounts()->archive($accountId);
 ```
 #### Request Parameters
 * [ModifiedAfter](#modifiedAfter)

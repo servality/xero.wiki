@@ -1,6 +1,6 @@
 ## Bank Transactions
 
-See [Bank Transaction](https://developer.xero.com/documentation/api/banktransactions) at Xero Developer for more information.
+See [Bank Transactions](https://developer.xero.com/documentation/api/banktransactions) at Xero Developer for more information.
 
 #### Setup
 see all configuration options on the [home](https://github.com/servality/xero/wiki) page
@@ -13,12 +13,15 @@ $xero = new XeroApplication($config);
 ```php
 $xero->bankTransactions()->get();
 ```
-#### Get Account by ID
+#### Get Bank Transaction by ID
 ```php
-$xero->bankTransactions()->get('3f82be0a-68d3-11e7-907b-a6006ad3dba0');
+$bankTransactionsId = '3f82be0a-68d3-11e7-907b-a6006ad3dba0';
+
+$xero->bankTransactions()->get($bankTransactionsId);
 ```
 #### Create
 ```php
+$bankTransactionId = '3f82be0a-68d3-11e7-907b-a6006ad3dba0';
 $xml = '
     <BankTransactions>
         <BankTransaction>
@@ -26,10 +29,11 @@ $xml = '
         </BankTransaction>
     </BankTransactions>';
 
-$xero->bankTransactions()->create('3f82be0a-68d3-11e7-907b-a6006ad3dba0', $xml);
+$xero->bankTransactions()->create($bankTransactionId, $xml);
 ```
 #### Update
 ```php
+$bankTransactionId = '3f82be0a-68d3-11e7-907b-a6006ad3dba0';
 $xml = '
     <BankTransactions>
         <BankTransaction>
@@ -38,15 +42,18 @@ $xml = '
     </BankTransactions>
 ';
 
-$xero->bankTransactions()->update('3f82be0a-68d3-11e7-907b-a6006ad3dba0', $xml);
+$xero->bankTransactions()->update($bankTransactionId, $xml);
 ```
 #### Delete
 ```php
-$xero->bankTransactions()->delete('3f82be0a-68d3-11e7-907b-a6006ad3dba0');
+$bankTransactionId = '3f82be0a-68d3-11e7-907b-a6006ad3dba0';
+
+$xero->bankTransactions()->delete('$bankTransactionId);
 ```
 #### Archive
 ```php
-$xero->bankTransactions()->archive('3f82be0a-68d3-11e7-907b-a6006ad3dba0');
+$bankTransactionId = '3f82be0a-68d3-11e7-907b-a6006ad3dba0';
+$xero->bankTransactions()->archive($bankTransactionId);
 ```
 #### Request Parameters
 * [ModifiedAfter](#modifiedAfter)

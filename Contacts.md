@@ -8,7 +8,9 @@ $xero->contacts()->get();
 ```
 #### Get Contact by ID
 ```php
-$xero->contacts()->get('7f01ac80-bd2a-4aad-acaa-80b4b606ae49');
+$contactId = '7f01ac80-bd2a-4aad-acaa-80b4b606ae49';
+
+$xero->contacts()->get($contactId);
 ```
 #### Create
 ```php
@@ -23,6 +25,7 @@ $xero->contacts()->create($xml)
 ```
 #### Update
 ```php
+$contactId = '7f01ac80-bd2a-4aad-acaa-80b4b606ae49';
 $xml = '
     <Contacts>
       <Contact>
@@ -30,7 +33,7 @@ $xml = '
       </Contact>
     </Contacts>';
 
-$xero->contacts()->update('7f01ac80-bd2a-4aad-acaa-80b4b606ae49', $xml);
+$xero->contacts()->update($contactId, $xml);
 ```
 
 #### Request Parameters

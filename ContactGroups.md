@@ -16,7 +16,9 @@ $xero->contactGroups()->get();
 ```
 #### Get contact Group by ID
 ```php
-$xero->contactGroups()->get('12c6b7c2-68dd-11e7-907b-a6006ad3dba0');
+$contactGroupId = '12c6b7c2-68dd-11e7-907b-a6006ad3dba0';
+
+$xero->contactGroups()->get($contactGroupId);
 ```
 #### Create
 ```php
@@ -58,15 +60,14 @@ $contacts = '
 
 $xero->contactGroups()->addContacts($contactGroupId, $contacts);
 ```
-#### Remove Contact
+#### Remove Contact from Group
 ```php
 $contactGroupId = '12c6b7c2-68dd-11e7-907b-a6006ad3dba0';
-
 $contactId = '7f01ac80-bd2a-4aad-acaa-80b4b606ae49';
 
 $xero->contactGroups()->removeContact($contactGroupId, $contactId);
 ```
-#### Remove All Contacts
+#### Remove All Contacts from Group
 ```php
 $contactGroupId = '12c6b7c2-68dd-11e7-907b-a6006ad3dba0';
 

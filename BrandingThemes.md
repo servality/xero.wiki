@@ -11,9 +11,11 @@ $xero = new XeroApplication($config);
 ```
 #### Get All Branding Themes
 ```php
-$xero->accounts()->get();
+$xero->brandingThemes()->get();
 ```
 #### Get Branding Theme by ID
 ```php
-$xero->bankTransfers()->get('bc1421b8-68db-11e7-907b-a6006ad3dba0');
+$brandingThemeId = 'bc1421b8-68db-11e7-907b-a6006ad3dba0';
+
+$xero->brandingThemes()->get($brandingThemeId);
 ```
