@@ -1,6 +1,6 @@
 ## Bank Transactions
 #### Setup
-see complete configuration options on the[home](https://github.com/servality/xero/wiki)page
+see complete configuration options on the [home](https://github.com/servality/xero/wiki) page
 ```php
 $config = [...];
 
@@ -59,15 +59,15 @@ $xero->bankTransactions()->modifiedAfter('')->get();
 ```
 ##### where <a id="where"></a>
 ```php
-$xero->bankTransactions()->where('name.contains("pty")')->get();
+$xero->bankTransactions()->where('Type=="SPEND")')->get();
 ```
 ##### order <a id="order"></a>
 ```php
 //Ascending
-$xero->bankTransactions()->order('name')->get();
+$xero->bankTransactions()->order('Total')->get();
 
 //Descending
-$xero->bankTransactions()->order('name', 'DESC')->get();
+$xero->bankTransactions()->order('Total', 'DESC')->get();
 ```
 ##### Page <a id="page"></a>
 ```php

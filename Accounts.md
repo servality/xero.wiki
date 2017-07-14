@@ -1,6 +1,6 @@
 ## Accounts
 #### Setup
-see complete configuration options on the[home](https://github.com/servality/xero/wiki)page
+see complete configuration options on the [home] (https://github.com/servality/xero/wiki)page
 ```php
 $config = [...];
 
@@ -56,13 +56,13 @@ $xero->accounts()->modifiedAfter('')->get();
 ```
 ##### where <a id="where"></a>
 ```php
-$xero->accounts()->where('name.contains("pty")')->get();
+$xero->accounts()->where('Name.contains("pty")')->get();
 ```
 ##### order <a id="order"></a>
 ```php
 //Ascending
-$xero->accounts()->order('name')->get();
+$xero->accounts()->order('Name')->get();
 
 //Descending
-$xero->accounts()->order('name', 'DESC')->get();
+$xero->accounts()->order('Name', 'DESC')->get();
 ```
