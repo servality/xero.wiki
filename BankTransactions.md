@@ -25,7 +25,8 @@ $xml = '
         <BankTransaction>
             ...
         </BankTransaction>
-    </BankTransactions>';
+    </BankTransactions>
+';
 
 $xero->bankTransactions()->create($bankTransactionId, $xml);
 ```
