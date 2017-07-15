@@ -1,12 +1,7 @@
 See [Branding Themes](https://developer.xero.com/documentation/api/branding-themes) at Xero Developer for more information.
 
-#### Setup
-see all configuration options on the [home](https://github.com/servality/xero/wiki) page
-```php
-$config = [...];
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
 
-$xero = new XeroApplication($config);
-```
 #### Get All Branding Themes
 ```php
 $xero->brandingThemes()->get();

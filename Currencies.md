@@ -1,5 +1,7 @@
 See [Currencies](https://developer.xero.com/documentation/api/currencies) at Xero Developer for more information.
 
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
+
 #### Get Currencies
 ```php
 $xero->accounts()->get();

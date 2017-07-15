@@ -1,5 +1,7 @@
 See [Credit Notes](https://developer.xero.com/documentation/api/credit-notes) at Xero Developer for more information.
 
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
+
 #### Get All Credit Notes
 ```php
 $xero->creditNotes()->get();

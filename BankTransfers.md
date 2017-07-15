@@ -1,12 +1,7 @@
 See [Bank Transfers](https://developer.xero.com/documentation/api/bank-transfers) at Xero Developer for more information.
 
-#### Setup
-see all configuration options on the [home](https://github.com/servality/xero/wiki) page
-```php
-$config = [...];
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
 
-$xero = new XeroApplication($config);
-```
 #### Get All Bank Transfers
 ```php
 $xero->bankTransfers()->get();

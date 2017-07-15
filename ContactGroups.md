@@ -1,12 +1,6 @@
 See [Contact Groups](https://developer.xero.com/documentation/api/contactgroups) at Xero Developer for more information.
 
-#### Setup
-see all configuration options on the [home](https://github.com/servality/xero/wiki) page
-```php
-$config = [...];
-
-$xero = new XeroApplication($config);
-```
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
 
 #### Get all Contact Groups
 ```php

@@ -1,5 +1,7 @@
 See [Contacts](https://developer.xero.com/documentation/api/contacts) at Xero Developer for more information.
 
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
+
 #### Get All Contacts
 ```php
 $xero->contacts()->get();

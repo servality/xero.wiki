@@ -1,12 +1,7 @@
 See [Bank Transactions](https://developer.xero.com/documentation/api/banktransactions) at Xero Developer for more information.
 
-#### Setup
-see all configuration options on the [home](https://github.com/servality/xero/wiki) page
-```php
-$config = [...];
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
 
-$xero = new XeroApplication($config);
-```
 #### Get All Bank Transactions
 ```php
 $xero->bankTransactions()->get();

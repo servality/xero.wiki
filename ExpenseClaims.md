@@ -1,5 +1,7 @@
 See [Expense Claims](https://developer.xero.com/documentation/api/expense-claims) at Xero Developer for more information.
 
+see the [home](https://github.com/servality/xero/wiki) page for application setup.
+
 #### Get All ExpenseClaims
 ```php
 $xero->expenseClaims()->get();
