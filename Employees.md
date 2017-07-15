@@ -20,7 +20,7 @@ $xml = '
     </Employees>
 ';
 
-$xero->contacts()->create($xml)
+$xero->employees()->create($xml)
 ```
 #### Update
 ```php
@@ -33,7 +33,7 @@ $xml = '
     </Employees>
 ';
 
-$xero->contacts()->update($employeeId, $xml);
+$xero->employees()->update($employeeId, $xml);
 ```
 
 #### Request Parameters
