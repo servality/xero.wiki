@@ -23,7 +23,7 @@ $targetLineItemID = '62eb60ba-68fe-11e7-907b-a6006ad3dba0';
 $xero->linkedTransactions->create(
     $sourceTransactionID,
     $sourceLineItemID,
-    $contactID = null,  //Not Required
+    $contactID,  //Not Required
     $targetTransactionID,  //Not Required
     $targetLineItemID  //Not Required
 );
