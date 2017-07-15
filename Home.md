@@ -1,6 +1,4 @@
-## Xero PHP Wrapper
-
-## Installation
+### Installation
 
 Recommended installation is through Composer.  
 
@@ -36,8 +34,8 @@ $xero = new XeroApplication($config);
 $xero->invoices()->get(); //return all invoices
 ```
 
-### Query Options
-Query options can be chained and must be followed by a get method to complete the request.
+### Request Parameters
+Request parameters can be chained and must be followed by a get, create or update method to complete the request.
 ```php
 $xero = new XeroApplication($config);
 
