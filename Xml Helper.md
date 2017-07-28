@@ -42,9 +42,23 @@ $newInvoiceArray = [
     ]
 ];
 
-$this->xml_one_resource($newInvoiceArray, 'Invoice');
-
-
+return $this->xml_one_resource($newInvoiceArray, 'Invoice');
+```
+##### Returned XML
+```xml
+<Invoice>
+    <Type>ACCREC</Type>
+    <Contact>
+           <ContactID>e32e2130-3d27-443a-8313-48fffa03cf53</ContactID>
+    </Contact>
+    <LineAmountTypes>Exclusive</LineAmountTypes>
+    <LineItems>
+        <Description>Line Item 1</Description>
+        <Quantity>10.000</Quantity>
+        <UnitAmount>11.0</UnitAmount>
+        <AccountCode>200</AccountCode>
+    </LineItems>
+</Invoice>
 ```
 
 ### Multiple Resources <a id="multipleResorces"></a>
@@ -86,6 +100,37 @@ $newInvoicesArray = [
     ]
 ];
 
-$this->xml_multiple_resources($newInvoiceArray, 'Invoice');
+return $this->xml_multiple_resources($newInvoiceArray, 'Invoice');
 
+```
+##### Returned XML
+```xml
+<Invoices>
+    <Invoice>
+        <Type>ACCREC</Type>
+        <Contact>
+               <ContactID>e32e2130-3d27-443a-8313-48fffa03cf53</ContactID>
+        </Contact>
+        <LineAmountTypes>Exclusive</LineAmountTypes>
+        <LineItems>
+            <Description>Line Item 1</Description>
+            <Quantity>10.000</Quantity>
+            <UnitAmount>11.0</UnitAmount>
+            <AccountCode>200</AccountCode>
+        </LineItems>
+    </Invoice>
+    <Invoice>
+            <Type>ACCREC</Type>
+            <Contact>
+                   <ContactID>e32e2130-3d27-443a-8313-48fffa03cf53</ContactID>
+            </Contact>
+            <LineAmountTypes>Exclusive</LineAmountTypes>
+            <LineItems>
+                <Description>Line Item 1</Description>
+                <Quantity>10.000</Quantity>
+                <UnitAmount>11.0</UnitAmount>
+                <AccountCode>200</AccountCode>
+            </LineItems>
+        </Invoice>
+</Invoices>
 ```
