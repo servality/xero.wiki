@@ -19,7 +19,7 @@ or add to composer.json:
 ### Basic Usage
 ```php
 $config = [
-       'authentication' => [
+       'oauth' => [
            'consumer_key' => 'appication_consumer_key',
            'consumer_secret' => 'appication_consumer_secret',
            'private_key_file' => 'path/to/private_key.pem',
